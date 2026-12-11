@@ -48,7 +48,7 @@ Here's a general pathway for becoming a Shopify developer:
 - [Shopify Theme Inspector for Chrome](https://shopify.dev/themes/tools/theme-inspector)
 - [Shopify Lighthouse CLI](https://shopify.dev/themes/tools/lighthouse-ci)
 - [Dawn Reference Theme](https://shopify.dev/themes/tools/dawn)
-- [Variant Shift — Shopify product CSV comparison](https://developer-release-checks.peakedart9.chatgpt.site/variant-shift/)
+- [Variant Shift — Shopify CSV duplicate SKU check](https://github.com/vova12345678910/variant-shift-shopify-csv)
 
 ## Books️
 
